@@ -1,0 +1,14 @@
+:root {
+    --main-color: red;
+    --font-size: 12px;
+    --primary-bg: #ffffff;
+    --primary-text: #000000;
+}
+
+
+body {
+    color: var(--main-color);
+    font-size: var(--font-size);
+    background-color: var(--primary-bg);
+    color: var(--primary-text);
+}
